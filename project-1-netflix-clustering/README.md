@@ -1,5 +1,7 @@
 # Project 1 — Netflix Movies and TV Shows Clustering
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/comNayaK/labmentix-projects/blob/main/project-1-netflix-clustering/Netflix_Clustering_OmkarnathNayak.ipynb)
+
 ## Overview
 
 An end-to-end Exploratory Data Analysis, statistical hypothesis testing, NLP preprocessing, and Unsupervised Machine Learning (Text Clustering) capstone project on the Netflix Movies and TV Shows catalog. The notebook analyzes catalog composition, geographic content specialization, the recent strategic shift toward TV Shows, and segments titles into 7 coherent, business-ready content verticals using text metadata.
